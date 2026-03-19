@@ -28,7 +28,7 @@ export default function Step2() {
                     编号：IT7148130 | SN：CN4161LL2
                   </p>
                   <p className="text-xs text-gray-500 mt-0.5">
-                    规格：27"/4K | SPU：4K 显示器
+                    规格：27 inch/4K | SPU：4K 显示器
                   </p>
                   <p className="text-xs text-gray-500 mt-0.5">
                     标签：<span className="inline-flex items-center px-1.5 py-0.5 rounded text-xs bg-gray-200 text-gray-700">标签1</span>

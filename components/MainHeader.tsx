@@ -33,7 +33,7 @@ export default function MainHeader({ activeTab, onTabChange }: MainHeaderProps) 
             <div className="flex items-center gap-2">
               <span className="text-lg">❖</span>
               <h1 className="text-base font-semibold text-gray-900">
-                【个人设备申请】1080P 显示器
+                [个人设备申请] 1080P 显示器
               </h1>
               <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
                 处理中
